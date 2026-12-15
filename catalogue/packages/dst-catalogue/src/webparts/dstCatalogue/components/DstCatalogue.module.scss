@@ -1,0 +1,115 @@
+.dstCatalogue {
+  color: "[theme:bodyText, default:#323130]";
+  color: var(--dst-browse-text, inherit);
+  font-family: var(--fontFamilyCustomFont700, var(--fontFamilyBase, inherit));
+  -webkit-font-smoothing: antialiased;
+}
+
+.webPartTitle {
+  margin: 0 0 12px;
+  // Match the Important links RTE H3 captured from the reference page.
+  font-family: var(--fontFamilyCustomFont1100, var(--fontFamilyBase, inherit));
+  font-size: var(--fontSizeBase600, 24px);
+  font-weight: var(--fontWeightSemibold, 600);
+  line-height: 1.3;
+  font-style: var(--fontStyleRegular, normal);
+}
+
+.filterSection {
+  display: grid;
+  gap: 16px;
+}
+
+.filterButton {
+  position: relative;
+  display: grid;
+  grid-template-columns: 20px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  min-height: 60px;
+  box-sizing: border-box;
+  border: 1px solid "[theme:themePrimary, default:#0078d4]";
+  border-color: var(--dst-browse-accent, "[theme:themePrimary, default:#0078d4]");
+  border-radius: 3px;
+  color: "[theme:bodyText, default:#323130]";
+  color: var(--dst-browse-text, inherit);
+  background: "[theme:bodyBackground, default:#ffffff]";
+  background: var(--dst-browse-background, "[theme:bodyBackground, default:#ffffff]");
+  // Native selector typography; the visible Quick Links label has its own role below.
+  font: inherit;
+  font-family: var(--fontFamilyCustomFont600, var(--fontFamilyBase, inherit));
+  font-size: var(--fontSizeBase300, 14px);
+  font-weight: var(--fontWeightCustomFont600, var(--fontWeightRegular, 400));
+  line-height: var(--lineHeightBase300, 20px);
+  text-align: left;
+  overflow-wrap: anywhere;
+
+  &:hover, &:focus-within {
+    background: "[theme:neutralLighter, default:#f3f2f1]";
+    background: var(--dst-browse-hover-background, "[theme:neutralLighter, default:#f3f2f1]");
+  }
+
+  &:focus-within {
+    outline: 2px solid "[theme:themePrimary, default:#0078d4]";
+    outline-color: var(--dst-browse-accent, "[theme:themePrimary, default:#0078d4]");
+    outline-offset: 2px;
+  }
+
+  &:has(select:disabled) {
+    color: "[theme:disabledText, default:#666666]";
+    color: var(--dst-browse-disabled-text, "[theme:disabledText, default:#666666]");
+    border-color: "[theme:disabledText, default:#666666]";
+    border-color: var(--dst-browse-disabled-text, "[theme:disabledText, default:#666666]");
+  }
+
+  select {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    font: inherit;
+    cursor: pointer;
+
+    &:disabled {
+      cursor: default;
+    }
+  }
+}
+
+.filterLabel {
+  // Match the captured #QuicklinksItemTitle rules, including its 1100 weight override.
+  font-family: var(--fontFamilyCustomFont1100, var(--fontFamilyBase, inherit));
+  font-size: var(--fontSizeBase300, 14px);
+  font-weight: var(--fontWeightCustomFont1100, var(--fontWeightSemibold, 600));
+  line-height: var(--lineHeightBase300, 20px);
+  font-style: var(--fontStyleRegular, normal);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.chevron {
+  justify-self: center;
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+}
+
+.filterMessage {
+  margin-top: 4px;
+  font-size: 12px;
+}
+
+.retryButton {
+  margin-left: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: "[theme:link, default:#005a8b]";
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}

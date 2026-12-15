@@ -1,0 +1,52 @@
+<content id="data-content">
+  <style>
+    .dst-pnp-results { color: inherit; font-family: inherit; }
+    .dst-pnp-results h3 { font-family: var(--fontFamilyCustomFont1100, var(--fontFamilyBase, inherit)); font-size: var(--fontSizeBase600, 24px); font-weight: var(--fontWeightSemibold, 600); line-height: 1.3; margin: 0 0 16px; }
+    .dst-pnp-results .dst-table-scroll { overflow-x: auto; }
+    .dst-pnp-results table { width: 100%; table-layout: fixed; border-collapse: collapse; text-align: left; }
+    .dst-pnp-results th, .dst-pnp-results td { vertical-align: top; padding: 12px 8px; border-bottom: 1px solid {{@root.theme.palette.neutralLight}}; overflow-wrap: break-word; white-space: normal; }
+    .dst-pnp-results th { font-weight: var(--fontWeightSemibold, 600); }
+    .dst-pnp-results a { color: {{@root.theme.palette.themePrimary}}; }
+    .dst-pnp-results .dst-result-count { margin: 0 0 12px; }
+  </style>
+  <section class="dst-pnp-results">
+    <h3>{{@root.data.browseHeading}}</h3>
+    {{#each @root.data.browseWarnings}}<p role="status">{{this}}</p>{{/each}}
+    <p class="dst-result-count">{{@root.data.totalItemsCount}} results</p>
+    {{#if @root.data.items.length}}
+    <div class="dst-table-scroll" role="region" aria-label="DST catalogue results" tabindex="0">
+      <table>
+        <colgroup>
+          <col style="width: 28%;"><col style="width: 9%;"><col style="width: 9%;"><col style="width: 14%;">
+          <col style="width: 9%;"><col style="width: 13%;"><col style="width: 9%;"><col style="width: 9%;">
+        </colgroup>
+        <thead><tr><th scope="col">DST</th><th scope="col">Type</th><th scope="col">Status</th><th scope="col">Lead</th><th scope="col">Population</th><th scope="col">Applicable sites</th><th scope="col">Released</th><th scope="col">Revised</th></tr></thead>
+        <tbody>
+          <!-- Keep the loop markers in comments so PnP's initial HTML parse preserves them inside tbody. -->
+          <!-- {{#each @root.data.items}} -->
+          <tr>
+            <td>{{#if DSTUrl}}<a href="{{DSTUrl}}" data-interception="off">{{DSTTitle}}</a>{{else}}<span title="This entry has no valid FH DST ID.">{{DSTTitle}}</span>{{/if}}</td>
+            <td>{{DSTType}}</td><td>{{DSTStatus}}</td><td>{{DSTLead}}</td><td>{{DSTPopulation}}</td><td>{{DSTSites}}</td>
+            <td>{{#if DSTReleased}}{{getDate DSTReleased "MMM D, YYYY"}}{{/if}}</td>
+            <td>{{#if DSTRevised}}{{getDate DSTRevised "MMM D, YYYY"}}{{/if}}</td>
+          </tr>
+          <!-- {{/each}} -->
+        </tbody>
+      </table>
+    </div>
+    {{else}}
+    <p>No DSTs were found for this selection.</p>
+    {{/if}}
+    {{#if @root.properties.paging.showPaging}}
+    <pnp-pagination
+      data-total-items="{{@root.data.totalItemsCount}}"
+      data-current-items-count="{{@root.data.items.length}}"
+      data-items-count-per-page="{{@root.properties.paging.itemsCountPerPage}}"
+      data-current-page-number="{{@root.paging.currentPageNumber}}"
+      data-hide-page-numbers="true"
+      data-theme-variant="{{JSONstringify @root.theme}}">
+    </pnp-pagination>
+    {{/if}}
+  </section>
+</content>
+<content id="placeholder-content"><p>Loading DST catalogue results…</p></content>

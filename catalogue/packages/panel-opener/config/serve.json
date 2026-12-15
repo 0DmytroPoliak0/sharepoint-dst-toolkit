@@ -1,0 +1,30 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://example.sharepoint.com/sites/sample-a58bc5e9/SitePages/FH-Landing-Page.aspx",
+      "fieldCustomizers": {
+        "test": {
+          "id": "53990d65-fee2-43a7-9b59-c399075e84a1",
+          "properties": {
+            "sampleText": "Value"
+          }
+        }
+      }
+    },
+    "panelOpener": {
+      "pageUrl": "https://example.sharepoint.com/sites/sample-a58bc5e9/SitePages/FH-Landing-Page.aspx",
+      "fieldCustomizers": {
+        "test": {
+          "id": "53990d65-fee2-43a7-9b59-c399075e84a1",
+          "properties": {
+            "sampleText": "Value"
+          }
+        }
+      }
+    }
+  },
+  "initialPage": "https://example.sharepoint.com/sites/sample-a58bc5e9/SitePages/FH-Landing-Page.aspx"
+}

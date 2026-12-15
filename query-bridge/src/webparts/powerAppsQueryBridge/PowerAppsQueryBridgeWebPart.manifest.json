@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "426a7b97-bab1-420f-af9f-60cfc9965c00",
+  "alias": "PowerAppsQueryBridgeWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart"],
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "Power Apps query bridge" },
+    "description": { "default": "Embeds a Power App in a SharePoint page and passes URL query-string parameters from the hosting page to the app." },
+    "officeFabricIconFontName": "PowerApps",
+    "properties": { "appUrl": "", "pageParameter": "dstID", "appParameter": "DSTID", "numericId": true, "frameTitle": "Power App", "height": 700 }
+  }]
+}

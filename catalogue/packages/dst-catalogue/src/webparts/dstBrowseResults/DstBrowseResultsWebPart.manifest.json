@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "3d76396b-a4ec-4645-86d9-2fa5c28da125",
+  "alias": "DstBrowseResultsWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "DST catalogue browse results" },
+    "description": { "default": "Lists DSTs matching the browse choice in the page URL." },
+    "officeFabricIconFontName": "ViewList",
+    "properties": {
+      "libraryId": "",
+      "detailsPageUrl": "",
+      "titleSort": "",
+      "firstLetter": "",
+      "impacted": "owstaxIdFHDSTImpacted",
+      "dstId": "FHDSTIDOWSNMBR",
+      "type": "owstaxIdFHDSTType",
+      "status": "",
+      "lead": "",
+      "population": "",
+      "applicableSites": "",
+      "released": "",
+      "revised": "",
+      "programTermSetId": "",
+      "typeTermSetId": ""
+    }
+  }]
+}

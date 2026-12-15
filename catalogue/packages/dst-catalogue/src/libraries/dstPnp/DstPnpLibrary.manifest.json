@@ -1,0 +1,9 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-library-manifest.schema.json",
+  "id": "87fb79cb-87b2-4eef-80b2-b264a5f42868",
+  "alias": "PulseDstPnpLibrary",
+  "componentType": "Library",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false
+}

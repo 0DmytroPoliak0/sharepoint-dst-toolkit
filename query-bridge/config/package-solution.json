@@ -1,0 +1,25 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "FraserHealth Pulse Power Apps Query Bridge",
+    "id": "10fe7ebb-c053-4a11-8c58-881074dcfe5e",
+    "version": "1.0.0.5",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": false,
+    "isDomainIsolated": false,
+    "developer": { "name": "Fraser Health", "websiteUrl": "", "privacyUrl": "", "termsOfUseUrl": "", "mpnId": "Undefined-1.22.2" },
+    "metadata": {
+      "shortDescription": { "default": "Embeds a Power App in a SharePoint page and passes URL query-string parameters from the hosting page to the app." },
+      "longDescription": { "default": "Embeds a Power App in a SharePoint page and passes URL query-string parameters from the hosting page to the app." },
+      "screenshotPaths": [], "videoUrl": "", "categories": []
+    },
+    "features": [{
+      "title": "Power Apps query bridge",
+      "description": "Embeds a Power App in a SharePoint page and passes URL query-string parameters from the hosting page to the app.",
+      "id": "dc40654e-a3f0-4694-8f47-b089b0a44889",
+      "version": "1.0.0.5",
+      "componentIds": ["426a7b97-bab1-420f-af9f-60cfc9965c00"]
+    }]
+  },
+  "paths": { "zippedPackage": "solution/pulse-power-apps-query-bridge.sppkg" }
+}

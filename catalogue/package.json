@@ -1,0 +1,14 @@
+{
+  "name": "pulse-dst",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.14.0 <23.0.0"
+  },
+  "scripts": {
+    "build": "npm run build:panel && npm run build:catalogue",
+    "build:catalogue": "npm --prefix packages/dst-catalogue run build",
+    "install:packages": "npm --prefix packages/panel-opener ci && npm --prefix packages/dst-catalogue ci",
+    "build:panel": "npm --prefix packages/panel-opener run build"
+  }
+}

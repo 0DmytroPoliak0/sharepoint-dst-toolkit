@@ -1,0 +1,44 @@
+.results {
+  color: "[theme:bodyText, default:#323130]";
+
+  h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 4px;
+  }
+
+  a {
+    color: "[theme:link, default:#005a8b]";
+  }
+}
+
+.selection {
+  margin: 0 0 16px;
+}
+
+.tableContainer {
+  overflow-x: auto;
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th, td {
+    border-bottom: 1px solid "[theme:neutralLight, default:#edebe9]";
+    padding: 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  td:first-child {
+    min-width: 180px;
+  }
+}
+
+.pager {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}

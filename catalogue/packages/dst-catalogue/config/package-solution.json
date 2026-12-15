@@ -1,0 +1,32 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "FraserHealth Pulse DST Catalogue Browse Buttons",
+    "id": "4c953631-89a0-42b5-a910-25652f7a4d5b",
+    "version": "1.0.0.10",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": false,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "DST catalogue browse buttons and library-backed PnP connector"
+      },
+      "longDescription": {
+        "default": "Browse DSTs by catalogue metadata and pass the selected URL filter or sort to the existing PnP Search Results web part through the included DST catalogue browse data source."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    }
+  },
+  "paths": {
+    "zippedPackage": "solution/sl-pulse-dst-catalogue.sppkg"
+  }
+}

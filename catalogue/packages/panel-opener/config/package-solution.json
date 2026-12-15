@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "FraserHealth Pulse DST Catalogue Panel Opener",
+    "id": "accc876b-20d4-4715-a616-c3f12893d5ff",
+    "version": "1.0.0.21",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "DST catalogue panel opener"
+      },
+      "longDescription": {
+        "default": "Opens DST catalogue item details in a Power Apps panel."
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "DST catalogue panel opener",
+        "description": "Opens DST catalogue item details in a Power Apps panel.",
+        "id": "ffc0591a-abb4-41f2-b9a0-33f738d042f5",
+        "version": "1.0.0.0",
+        "assets": {
+          "elementManifests": [
+            "FieldCustomizer.PanelOpener.xml"
+          ]
+        }
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/sl-pulse-panel-opener.sppkg"
+  }
+}

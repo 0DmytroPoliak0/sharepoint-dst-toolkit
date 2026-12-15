@@ -1,0 +1,32 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "dst-pnp-library": {
+      "components": [{
+        "entrypoint": "./lib/libraries/dstPnp/DstPnpLibrary.js",
+        "manifest": "./src/libraries/dstPnp/DstPnpLibrary.manifest.json"
+      }]
+    },
+    "dst-catalogue-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/dstCatalogue/DstCatalogueWebPart.js",
+          "manifest": "./src/webparts/dstCatalogue/DstCatalogueWebPart.manifest.json"
+        }
+      ]
+    },
+    "dst-browse-results-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/dstBrowseResults/DstBrowseResultsWebPart.js",
+          "manifest": "./src/webparts/dstBrowseResults/DstBrowseResultsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "DstCatalogueWebPartStrings": "lib/webparts/dstCatalogue/loc/{locale}.js"
+  }
+}
